@@ -1,10 +1,13 @@
 # JspServletBeans
 * コンセプト
-* サポート範囲
+* 提供機能一覧
 ##  コンセプト：JSP&ServletをBeansで簡単に！
 ### [フォーム入力](https://github.com/k-aizawa/JspServletBeans/wiki/FormInput)
 
 ### データベースアクセス
 TBD
-### バリデーション
-TBD
+
+##提供機能一覧
+
+### フォーム入力
+### データベースアクセス
